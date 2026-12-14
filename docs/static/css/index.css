@@ -922,7 +922,7 @@ code {
 @media (min-width: 901px) {
   .teleoperation { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .teleoperation .demo-card { grid-column: span 2; }
-  .teleoperation .demo-card:nth-child(-n+2) { grid-column: span 3; }
+  .teleoperation .demo-card:nth-last-child(-n+2) { grid-column: span 3; }
 }
 .figure-trigger {
   display: block;

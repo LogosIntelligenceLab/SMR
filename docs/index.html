@@ -19,12 +19,14 @@
     <link rel="canonical" href="https://logosintelligencelab.github.io/SMR/" />
     <title>SMR: Learning Streaming Motion Retargeting from Human Motion Semantics</title>
     <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg?v=2" />
-    <link rel="stylesheet" href="static/css/index.css?v=4" />
+    <link rel="stylesheet" href="static/css/index.css?v=5" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.onload=null;this.media='all'"
     />
     <script defer src="static/js/index.js?v=4"></script>
   </head>
@@ -81,8 +83,8 @@
             loop
             playsinline
             preload="metadata"
-            poster="static/videos/arms-smr.jpg?v=3"
-            src="static/videos/arms-smr.mp4?v=3"
+            poster="static/videos/pillow.jpg"
+            src="static/videos/pillow.mp4"
           ></video>
         </div>
         <div class="hero-scrim"></div>
@@ -111,7 +113,7 @@
         <div class="hero-bottom">
           <div class="hero-status" aria-live="polite">
             <span class="status-dot"></span>
-            <span id="hero-clip-label">Arm motion</span>
+            <span id="hero-clip-label">Moving a pillow</span>
             <span class="hero-status-detail">SMR teleoperation · Unitree G1</span>
           </div>
           <div class="rollout-selector" role="group" aria-label="Select an SMR teleoperation video"></div>
@@ -567,18 +569,8 @@
         <div class="container">
           <p class="section-index">Real robot</p>
           <h2 class="title is-3">Streaming teleoperation on Unitree G1</h2>
-          <p class="section-intro">SMR translates the operator’s movements into references for the G1. The five clips show the robot moving its arms, kneeling, moving a pillow on a bed, walking with a bag and handling a cloth at a washing machine.</p>
+          <p class="section-intro">SMR translates the operator’s movements into references for the G1. The five clips show the robot moving a pillow on a bed, walking with a bag, handling a cloth at a washing machine, moving its arms and kneeling.</p>
           <div class="demo-grid teleoperation">
-            <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Arms"
-                aria-label="Arm motion" poster="static/videos/arms-smr.jpg?v=3" src="static/videos/arms-smr.mp4?v=3"></video>
-              <figcaption>Arm motion</figcaption>
-            </figure>
-            <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Kneeling"
-                aria-label="Kneeling" poster="static/videos/kneeling-smr.jpg?v=3" src="static/videos/kneeling-smr.mp4?v=3"></video>
-              <figcaption>Kneeling</figcaption>
-            </figure>
             <figure class="demo-card">
               <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Pillow"
                 aria-label="Moving a pillow" poster="static/videos/pillow.jpg" src="static/videos/pillow.mp4"></video>
@@ -593,6 +585,16 @@
               <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Washer"
                 aria-label="Handling a cloth at the washer" poster="static/videos/washer.jpg" src="static/videos/washer.mp4"></video>
               <figcaption>Handling a cloth at the washer</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Arms"
+                aria-label="Arm motion" poster="static/videos/arms-smr.jpg?v=3" src="static/videos/arms-smr.mp4?v=3"></video>
+              <figcaption>Arm motion</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Kneeling"
+                aria-label="Kneeling" poster="static/videos/kneeling-smr.jpg?v=3" src="static/videos/kneeling-smr.mp4?v=3"></video>
+              <figcaption>Kneeling</figcaption>
             </figure>
           </div>
         </div>
