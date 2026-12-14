@@ -3,26 +3,30 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="SMR learns streaming humanoid motion retargeting from robot-aware human semantics and semantic-conditioned physics experts."
-    />
+    <meta name="description" content="SMR learns from simulated physics experts to turn live human poses into Unitree G1 motion references, using only current and past frames." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://logosintelligencelab.github.io/SMR/" />
+    <meta property="og:title" content="SMR: Learning Streaming Motion Retargeting from Human Motion Semantics" />
+    <meta property="og:description" content="SMR learns from simulated physics experts to turn live human poses into Unitree G1 motion references, using only current and past frames." />
+    <meta property="og:image" content="https://logosintelligencelab.github.io/SMR/static/images/teaser.jpg" />
+    <meta property="og:image:alt" content="Matching human and Unitree G1 poses during a flip" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SMR: Learning Streaming Motion Retargeting from Human Motion Semantics" />
+    <meta name="twitter:description" content="SMR learns from simulated physics experts to turn live human poses into Unitree G1 motion references, using only current and past frames." />
+    <meta name="twitter:image" content="https://logosintelligencelab.github.io/SMR/static/images/teaser.jpg" />
     <meta name="author" content="Chun Gu, Juntong Zhang, Jingyu Li, Li Zhang" />
     <meta name="theme-color" content="#1a1d23" />
     <link rel="canonical" href="https://logosintelligencelab.github.io/SMR/" />
-    <title>
-      SMR: Learning streaming motion retargeting for humanoids from human
-      semantic
-    </title>
+    <title>SMR: Learning Streaming Motion Retargeting from Human Motion Semantics</title>
     <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg?v=2" />
-    <link rel="stylesheet" href="static/css/index.css?v=70cf5f3023" />
+    <link rel="stylesheet" href="static/css/index.css?v=4" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
       rel="stylesheet"
     />
-    <script defer src="static/js/index.js"></script>
+    <script defer src="static/js/index.js?v=4"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -35,7 +39,7 @@
         <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
           <a href="#overview">Overview</a><a href="#abstract">Abstract</a
           ><a href="#method">Method</a><a href="#evaluation">Evaluation</a
-          ><a href="#results">Results</a><a href="#simulation">Simulation</a
+          ><a href="#results">Results</a><a href="#simulation">References</a
           ><a href="#demos">Real robot</a><a href="#BibTeX">BibTeX</a>
         </nav>
         <button
@@ -54,7 +58,7 @@
       <nav>
         <a href="#overview">Overview</a><a href="#abstract">Abstract</a
         ><a href="#method">Method</a><a href="#evaluation">Evaluation</a
-        ><a href="#results">Results</a><a href="#simulation">Simulation</a
+        ><a href="#results">Results</a><a href="#simulation">References</a
         ><a href="#demos">Real robot</a><a href="#BibTeX">BibTeX</a>
       </nav>
     </aside>
@@ -77,8 +81,8 @@
             loop
             playsinline
             preload="metadata"
-            poster="static/videos/arms-smr.jpg"
-            src="static/videos/arms-smr.mp4"
+            poster="static/videos/arms-smr.jpg?v=3"
+            src="static/videos/arms-smr.mp4?v=3"
           ></video>
         </div>
         <div class="hero-scrim"></div>
@@ -92,12 +96,11 @@
         </div>
         <div class="hero-content">
           <p class="hero-kicker">
-            Learning human motion. Realizing robot motion.
+            Human motion · Unitree G1
           </p>
           <h1 class="hero-title">S<span class="brand-accent">M</span>R</h1>
           <p class="hero-subtitle">
-            Learning streaming motion retargeting<br />for humanoids from human
-            semantic
+            Learning Streaming Motion Retargeting<br />from Human Motion Semantics
           </p>
           <div class="badges">
             <span>Robot-aware semantics</span
@@ -106,44 +109,12 @@
           </div>
         </div>
         <div class="hero-bottom">
-          <div class="hero-status">
-            <span class="status-dot"></span
-            ><span id="hero-clip-label">Upper-body motion</span
-            ><span class="hero-status-detail"
-              >SMR · Physical Unitree G1 · Source playback</span
-            >
+          <div class="hero-status" aria-live="polite">
+            <span class="status-dot"></span>
+            <span id="hero-clip-label">Arm motion</span>
+            <span class="hero-status-detail">SMR teleoperation · Unitree G1</span>
           </div>
-          <div
-            class="rollout-selector"
-            role="group"
-            aria-label="Select featured SMR demonstration"
-          >
-            <button
-              type="button"
-              class="active"
-              aria-pressed="true"
-              data-clip="arms-smr"
-              data-label="Upper-body motion"
-            >
-              Upper body
-            </button>
-            <button
-              type="button"
-              aria-pressed="false"
-              data-clip="kneeling-smr"
-              data-label="Crouching &amp; kneeling"
-            >
-              Kneeling
-            </button>
-            <button
-              type="button"
-              aria-pressed="false"
-              data-clip="bag-smr"
-              data-label="Motion with a hand-held bag"
-            >
-              With a bag
-            </button>
-          </div>
+          <div class="rollout-selector" role="group" aria-label="Select an SMR teleoperation video"></div>
           <div class="hero-actions">
             <a class="hero-scroll" href="#highlights"
               >Explore the project <span aria-hidden="true">↓</span></a
@@ -169,12 +140,12 @@
           <div class="stat-group">
             <h2>Closed-loop performance</h2>
             <p><strong>97.0%</strong> motion completion</p>
-            <p>400 test motions · Frozen Unitree G1 controller · Simulation</p>
+            <p>400 motions · Frozen MimicLite · G1 simulation</p>
           </div>
           <div class="stat-group">
             <h2>Streaming inference</h2>
             <p><strong>0.37 ms</strong> per model frame</p>
-            <p>50 Hz input · Reported model-step timing</p>
+            <p>50 Hz input · CUDA Graph model step</p>
           </div>
           <div class="stat-group">
             <h2>Physics-grounded motion</h2>
@@ -185,12 +156,9 @@
       </section>
       <section class="project-info">
         <div class="container has-text-centered">
-          <p class="eyebrow">arXiv:2610.29169 · 2026</p>
+          <p class="eyebrow">arXiv:2610.29169v3 · 25 November 2026</p>
           <h2 class="project-title">S<span class="brand-accent">M</span>R</h2>
-          <p class="project-subtitle">
-            Learning streaming motion retargeting for humanoids from human
-            semantic
-          </p>
+          <p class="project-subtitle">Learning Streaming Motion Retargeting from Human Motion Semantics</p>
           <p class="is-size-5 publication-authors">
             <span class="author-block"
               ><a
@@ -222,7 +190,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 >Li Zhang</a
-              ><sup>1,2,3*</sup></span
+              ><sup>1,2,3†</sup></span
             >
           </p>
           <p class="publication-authors affiliations">
@@ -230,9 +198,8 @@
             ><span><sup>2</sup>Shanghai Innovation Institute</span
             ><span><sup>3</sup>Logos Intelligence Lab</span>
           </p>
-          <p class="publication-authors contribution-note"><sup>*</sup>Corresponding author (<a href="mailto:lizhangfd@fudan.edu.cn">lizhangfd@fudan.edu.cn</a>).</p>
+          <p class="publication-authors contribution-note"><sup>†</sup>Corresponding author (<a href="mailto:lizhangfd@fudan.edu.cn">lizhangfd@fudan.edu.cn</a>).</p>
           <div class="publication-links">
-            <a class="button" href="https://arxiv.org/pdf/2610.29169" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="button" href="https://arxiv.org/abs/2610.29169" target="_blank" rel="noopener noreferrer">arXiv</a>
             <a class="button" href="https://github.com/LogosIntelligenceLab/SMR" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a class="button" href="#BibTeX">BibTeX</a>
@@ -242,21 +209,21 @@
 
       <section class="hero teaser" id="overview">
         <div class="container is-max-desktop">
-          <div class="hero-body">
-            <figure class="figure-frame figure-frame--hero">
-              <img
-                src="static/images/pipeline.jpg?v=75e1b16de4"
-                alt="SMR pipeline: human motions are converted to robot-aware semantics, tracked by physics experts, and distilled into a causal retargeter"
-                fetchpriority="high"
-              />
-            </figure>
-            <p class="subtitle teaser-caption has-text-centered">
-              <strong>SMR</strong> turns human motion into robot-aware
-              task-space targets. Physics experts execute these targets in
-              simulation. Accepted state rollouts train a strictly causal
-              transformer that generates motion references from current and past
-              human observations.
-            </p>
+          <div class="method-detail-grid">
+            <div class="method-copy">
+              <p class="section-index">Overview</p>
+              <h3>One robot reference per human pose</h3>
+              <p class="content">
+                A human and a humanoid have different proportions. SMR describes the motion
+                with body landmarks and lets a simulated robot learn how to follow them.
+                A single Transformer then predicts G1 joint positions and pelvis motion
+                as each human frame arrives. A separate whole-body controller executes the references.
+              </p>
+            </div>
+          <figure class="figure-frame">
+            <img src="static/images/teaser.jpg?v=3" width="1800" height="1052" alt="Human and G1 poses linked at matching timestamps in a 360° flip" loading="lazy" />
+            <figcaption>Arrows pair each input with its G1 reference. The 13× speedup compares model-step and solver timings at 50 Hz.</figcaption>
+          </figure>
           </div>
         </div>
       </section>
@@ -311,79 +278,47 @@
 
       <section class="section paper-section" id="method">
         <div class="container is-max-desktop has-text-centered">
-          <p class="section-index">02 / From semantics to references</p>
+          <p class="section-index">From human poses to robot references</p>
           <h2 class="title is-3">Method</h2>
-          <div class="content has-text-justified">
-            <figure class="figure-frame">
-              <img
-                src="static/images/figure3-robot-aware-semantics.jpg?v=0c8c28352d"
-                alt="Eight paired source SMPL-H and Unitree G1 poses with semantic landmark targets overlaid on Unitree G1"
-                loading="lazy"
-              />
-              <figcaption>
-                Qualitative examples of robot-aware semantic tracking across
-                eight motions. Each example pairs a source SMPL-H pose (inset)
-                with the corresponding Unitree G1 pose produced by a physics expert in
-                simulation. Colored markers and axes depict the transported
-                landmark targets, while the Unitree G1 poses preserve distinctive
-                features of the source postures despite differences in
-                morphology.
-              </figcaption>
-            </figure>
-            <div class="method-detail-grid">
-              <div class="method-copy">
-                <p class="section-index">
-                  Semantic-conditioned physics experts
-                </p>
-                <h3>Let the robot realize the motion.</h3>
-                <p>
-                  Expert policies track semantic task-space targets directly in
-                  simulation. Contact, balance, and actuator constraints shape
-                  the executed trajectory. Only expert rollouts that pass
-                  semantic and physical validity checks become student
-                  supervision. IK is used only to initialize expert episodes.
-                </p>
-                <ul class="feature-list">
-                  <li>
-                    <span>01</span> Robot-aware body landmark commands express
-                    the human motion task.
-                  </li>
-                  <li>
-                    <span>02</span> Accepted simulator state rollouts provide
-                    dynamics-grounded labels.
-                  </li>
-                  <li>
-                    <span>03</span> A causal student uses current and past human
-                    observations, with no future human frames.
-                  </li>
-                </ul>
-              </div>
-              <figure class="figure-frame figure-frame--architecture">
-                <img
-                  src="static/images/pipeline.jpg?v=75e1b16de4"
-                  alt="Complete SMR training and deployment pipeline"
-                  loading="lazy"
-                />
-                <figcaption>
-                  The student outputs robot motion references; a downstream
-                  whole-body controller executes them.
-                </figcaption>
-              </figure>
-            </div>
+          <figure class="figure-frame">
+            <img src="static/images/pipeline.jpg?v=3" width="2400" height="1067" alt="SMR training and inference pipeline from motion datasets to the causal retargeter" loading="lazy" />
+            <figcaption>A–C convert motion datasets into robot-aware targets and group related motions. D trains physics experts in simulation. E uses accepted robot states to train one streaming model.</figcaption>
+          </figure>
+          <div class="method-steps has-text-justified">
+            <article>
+              <h3>Map the body landmarks</h3>
+              <p>SMR samples SMPL-H motion at 50 Hz, scales pelvis motion by leg length and follows human limb directions using G1 segment lengths. It computes positions, orientations and linear and angular velocities at 15 landmarks.</p>
+            </article>
+            <article>
+              <h3>Train physics experts</h3>
+              <p>Motion embeddings group 100STYLE and BONES-SEED into 32 and 256 clusters. Smaller collections use one expert per motion. PPO trains each expert to follow targets under contact and actuator constraints. Inverse kinematics supplies reset poses only. Offline experts can use up to 80 ms of future commands.</p>
+            </article>
+          </div>
+          <figure class="figure-frame">
+            <img src="static/images/figure3-robot-aware-semantics.jpg?v=3" width="2400" height="589" alt="Six simulated G1 poses with smaller human poses and transported targets" loading="lazy" />
+            <figcaption>Each inset shows the source pose. Colored markers and axes show the targets the expert tracks on the simulated G1.</figcaption>
+          </figure>
+          <div class="method-steps has-text-justified">
+            <article>
+              <h3>Learn from executed states</h3>
+              <p>Across 428 experts, 89,686 of 145,933 rollouts finish and pass tracking and physical checks. The training split for the qualitative figures contains 80,728 rollouts. Human poses and robot states are paired at 30, 50 and 90 Hz. Training adds pose noise, short holds and losses for velocity, foot penetration and slip.</p>
+            </article>
+            <article>
+              <h3>Stream without lookahead</h3>
+              <p>A four-layer Transformer reads an 85-dimensional pose and pelvis-motion vector. Each layer caches up to 127 previous tokens. The model predicts 29 joint positions and six pelvis offsets relative to the current human target. MimicLite tracks this reference on the G1. No future human frame is required.</p>
+            </article>
           </div>
         </div>
       </section>
 
       <section class="section benchmark-section" id="evaluation">
         <div class="container is-max-desktop has-text-centered">
-          <p class="section-index section-index--light">03 / Evaluation</p>
+          <p class="section-index">Simulation · Student-Final checkpoint</p>
           <h2 class="title is-3">Closed-loop execution on Unitree G1</h2>
           <p class="benchmark-copy">
-            All methods are compared on the same 400 motions in simulation using
-            the same frozen MimicLite whole-body controller. Success means
-            completing a motion without the paper's pelvis-height or
-            projected-gravity failure conditions. Errors include all motions,
-            including failures.
+            All five methods use the same frozen MimicLite controller in mjlab.
+            The 400 motions were in the expert training pools. Their source groups were held out
+            during student training. SMR completes 388 motions, compared with 360 for GMR and 368 for NMR.
           </p>
           <div
             class="barchart"
@@ -425,11 +360,9 @@
               <strong>97%</strong>
             </div>
           </div>
-          <div class="results-table-wrap">
+          <div class="results-table-wrap" tabindex="0" role="region" aria-label="Closed-loop results">
             <table class="results-table">
-              <caption>
-                Closed-loop evaluation on 400 motions using the same frozen whole-body controller. SMR achieves the highest success rate and lowest tracking and human-target errors, demonstrating more reliable execution and better preservation of human motion semantics.
-              </caption>
+              <caption>Table 3 · Completion and execution errors across all 400 motions, including failures.</caption>
               <thead>
                 <tr>
                   <th scope="col">Reference source</th>
@@ -473,314 +406,201 @@
             </table>
           </div>
           <p class="benchmark-copy">
-            MPJPE measures tracking error relative to the robot reference;
-            E-MPJPE measures executed wrist and ankle errors relative to the
-            human targets.
+            MPJPE measures tracking of the robot reference. E-MPJPE compares the executed
+            wrists and ankles with human targets. A rollout fails if absolute pelvis-height
+            error exceeds 0.30 m or the absolute difference in the vertical component of
+            projected gravity exceeds 0.8. Incomplete or non-finite runs also fail.
           </p>
+          <h3 class="result-heading">How close are the references to the human motion?</h3>
           <p class="benchmark-copy">
-            At 50 Hz, the SMR model step takes 0.37 ms per frame, compared with
-            4.87 ms for the warm-started GMR solve under the reported protocol.
+            Before controller execution, the semantic expert reduces world-frame landmark
+            error from 8.2 cm to 2.8 cm compared with the GMR-conditioned expert.
+            The Student-Final model reaches 2.0 cm root-relative error, with more foot slip
+            and self-collision than its teacher.
           </p>
+          <div class="results-table-wrap" tabindex="0" role="region" aria-label="Table 2 · Reference quality on 4,658 motions. Lower is better in each column.">
+            <table class="results-table">
+              <caption>Table 2 · Reference quality on 4,658 motions. Lower is better in each column.</caption>
+              <thead><tr><th scope="col">Reference source</th><th scope="col">World (m)</th><th scope="col">Root-relative (m)</th><th scope="col">Pelvis mean (m)</th><th scope="col">Pelvis final (m)</th><th scope="col">Limit (%)</th><th scope="col">Collision (%)</th><th scope="col">Slip (m/s)</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">GMR</th><td>0.077</td><td>0.029</td><td>0.064</td><td>0.075</td><td>0.00</td><td>3.53</td><td>0.045</td></tr>
+              <tr><th scope="row">NMR</th><td>0.163</td><td>0.032</td><td>0.156</td><td>0.387</td><td>0.00</td><td>2.75</td><td>0.050</td></tr>
+              <tr><th scope="row">GMR-supervised Student</th><td>0.063</td><td>0.030</td><td>0.051</td><td>0.044</td><td>29.59</td><td>2.90</td><td>0.040</td></tr>
+              <tr><th scope="row">GMR-Expert Student</th><td>0.068</td><td>0.034</td><td>0.053</td><td>0.045</td><td>0.08</td><td>1.78</td><td>0.033</td></tr>
+              <tr class="is-highlight"><th scope="row">SMR</th><td>0.027</td><td>0.020</td><td>0.016</td><td>0.019</td><td>0.01</td><td>1.79</td><td>0.030</td></tr>
+              <tr><th scope="row">GMR-conditioned Expert</th><td>0.082</td><td>0.038</td><td>0.064</td><td>0.075</td><td>0.02</td><td>0.01</td><td>0.024</td></tr>
+              <tr><th scope="row">Semantic Expert</th><td>0.028</td><td>0.023</td><td>0.013</td><td>0.011</td><td>0.02</td><td>0.01</td><td>0.017</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="media-note">World and root-relative columns measure landmark error. Limit and collision report the share of intervals with joint-limit violations or self-collisions. Slip measures support-foot speed.</p>
         </div>
       </section>
 
       <section class="section" id="results">
         <div class="container is-max-desktop">
-          <p class="section-index has-text-centered">04 / Results</p>
-          <h2 class="title is-3 has-text-centered">Qualitative comparisons</h2>
-          <figure class="figure-frame">
-            <img
-              src="static/images/qualitative-comparison.jpg"
-              alt="Eight matched human poses and corresponding Unitree G1 reference poses from GMR, NMR, and SMR"
-              loading="lazy"
-            />
-            <figcaption>
-              Qualitative comparison of Unitree G1 reference poses at matched
-              timestamps from eight human motions. The rows show source SMPL
-              poses and the corresponding references produced by GMR, NMR, and
-              SMR. Compared with GMR and NMR, SMR better preserves the source
-              whole-body posture, especially in the crouching, kneeling, and
-              floor-level examples.
-            </figcaption>
-          </figure>
+          <p class="section-index has-text-centered">Training and inference</p>
+          <h2 class="title is-3 has-text-centered">Scaling and controller training</h2>
           <div class="visual-grid">
-            <figure class="figure-frame">
-              <img
-                src="static/images/scaling.jpg"
-                alt="SMR data and model scaling curves"
-                loading="lazy"
-              />
-              <figcaption>Data and model scaling. Gains diminish beyond 50% training data, while the 12.7M model achieves the lowest held-out error.</figcaption>
+          <figure class="figure-frame">
+            <img src="static/images/scaling.jpg?v=3" width="1440" height="856" alt="Held-out normalized mean squared error by data fraction and model size" loading="lazy" />
+            <figcaption>Figure 6 · Lower is better. For the Base student, most of the gain comes from the first 50% of the training data. At a fixed budget, 12.7M parameters gives the lowest held-out error.</figcaption>
+          </figure>
+          <figure class="figure-frame">
+            <img src="static/images/controller-training-curves.jpg?v=3" width="1440" height="810" alt="MimicLite episode length and reward over the first 3,000 iterations" loading="lazy" />
+            <figcaption>Figure 7 · One run per source, with 8,192 environments per GPU on eight GPUs. At 3,000 iterations, SMR has the longest episodes and NMR the highest mean reward. Each run trains on its own reference distribution.</figcaption>
+          </figure>
+          </div>
+          <h3 class="result-heading">What changes when training the student?</h3>
+          <p class="benchmark-copy">
+            Adding velocity and contact losses to the Base student reduces foot slip from
+            0.0512 to 0.0325 m/s. Adding pose noise and one- or two-frame holds to that
+            model brings E-MPJPE down to 0.0795 m. Completion varies by just 0.25 percentage points.
+          </p>
+          <div class="results-table-wrap" tabindex="0" role="region" aria-label="Table 4 · Matched student ablation. The last three columns use the frozen controller.">
+            <table class="results-table">
+              <caption>Table 4 · Matched student ablation. The last three columns use the frozen controller.</caption>
+              <thead><tr><th scope="col">Variant</th><th scope="col">Normalized MSE ↓</th><th scope="col">Root-relative (m) ↓</th><th scope="col">Slip (m/s) ↓</th><th scope="col">MPJPE (m) ↓</th><th scope="col">E-MPJPE (m) ↓</th><th scope="col">Success ↑</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Base</th><td>0.24580</td><td>0.0288</td><td>0.0512</td><td>0.0428</td><td>0.0839</td><td>96.75%</td></tr>
+              <tr><th scope="row">Auxiliary losses</th><td>0.24521</td><td>0.0276</td><td>0.0325</td><td>0.0412</td><td>0.0814</td><td>96.75%</td></tr>
+              <tr><th scope="row">Augmentation</th><td>0.24642</td><td>0.0287</td><td>0.0501</td><td>0.0411</td><td>0.0819</td><td>96.75%</td></tr>
+              <tr class="is-highlight"><th scope="row">SMR (both)</th><td>0.24863</td><td>0.0283</td><td>0.0329</td><td>0.0392</td><td>0.0795</td><td>97.00%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="result-heading">How fast is one reference update?</h3>
+          <p class="benchmark-copy">The 12.7M model takes 0.37 ms per CUDA Graph step, compared with 4.87 ms for the warm-started GMR solve. These timings exclude the rest of the teleoperation system.</p>
+          <div class="results-table-wrap" tabindex="0" role="region" aria-label="Table 5 · Per-frame retargeting at 50 Hz, averaged over three warm-run medians.">
+            <table class="results-table">
+              <caption>Table 5 · Per-frame retargeting at 50 Hz, averaged over three warm-run medians.</caption>
+              <thead><tr><th scope="col">Method</th><th scope="col">Parameters</th><th scope="col">Time per frame ↓</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">GMR</th><td>—</td><td>4.87 ms</td></tr>
+              <tr><th scope="row">SMR Small</th><td>0.81M</td><td>0.34 ms</td></tr>
+              <tr><th scope="row">SMR Medium</th><td>3.19M</td><td>0.35 ms</td></tr>
+              <tr class="is-highlight"><th scope="row">SMR Large (used)</th><td>12.7M</td><td>0.37 ms</td></tr>
+              <tr><th scope="row">SMR XLarge</th><td>50.5M</td><td>0.58 ms</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="result-heading">Timing and balance on the physical G1</h3>
+          <p class="benchmark-copy">MimicLite tracks the two reference sources in independent teleoperation recordings. These examples illustrate arm timing and kneeling stability. The completion rates above apply only to simulation.</p>
+          <figure class="figure-frame">
+            <img src="static/images/figure6-sequences.jpg?v=3" width="2200" height="1300" alt="Arm motion and kneeling on a physical Unitree G1 with GMR and SMR" loading="lazy" />
+            <figcaption>Figure 8 · Time runs left to right. In the two upper rows, GMR falls out of phase with the operator’s arm motion and loses balance while kneeling. The two lower rows show stable SMR trials.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section paper-section--tinted" id="simulation">
+        <div class="container">
+          <p class="section-index">Qualitative results</p>
+          <h2 class="title is-3">Human motion and G1 references</h2>
+          <p class="section-intro">
+            Watch the blue SMPL-H input on the left and the SMR reference on the right.
+            The clips show the motion before a controller executes it on the G1.
+          </p>
+          <div class="demo-grid">
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Webster flip" poster="static/videos/webster-flip.jpg" src="static/videos/webster-flip.mp4"></video>
+              <figcaption>Webster flip</figcaption>
             </figure>
-            <figure class="figure-frame">
-              <img
-                src="static/images/controller-training-curves.jpg"
-                alt="Whole-body controller training curves for different reference sources"
-                loading="lazy"
-              />
-              <figcaption>
-                MimicLite training with different motion references. SMR achieves longer episodes and higher rewards by 4,000 iterations.
-              </figcaption>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Jump into a shoulder roll" poster="static/videos/tiger-roll.jpg" src="static/videos/tiger-roll.mp4"></video>
+              <figcaption>Jump into a shoulder roll</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Spinning kick" poster="static/videos/spin-kick.jpg" src="static/videos/spin-kick.mp4"></video>
+              <figcaption>Spinning kick</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Fall and get up" poster="static/videos/lafan-getup.jpg" src="static/videos/lafan-getup.mp4"></video>
+              <figcaption>Fall and get up</figcaption>
+            </figure>
+          </div>
+          <p class="media-note">
+            The flip, shoulder roll and kick use human poses reconstructed from G1 trajectories.
+            The fall and recovery come from LaFAN1. The paper’s qualitative examples use the
+            50,000-step SMR checkpoint.
+          </p>
+          <h3 class="result-heading">Comparing motion references</h3>
+          <p class="benchmark-copy">
+            Each clip pairs the human motion with GMR, NMR and SMR at matching timestamps.
+            Compare arm alignment during the overhead reach and watch how the knees bend
+            and the torso tilts during the half squat.
+          </p>
+          <div class="demo-grid panels">
+            <figure class="demo-card">
+              <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Overhead reach" poster="static/videos/overhead-reach.jpg" src="static/videos/overhead-reach.mp4"></video>
+              <figcaption>Overhead reach</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Floor support" poster="static/videos/floor-support.jpg" src="static/videos/floor-support.mp4"></video>
+              <figcaption>Floor support</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Dance step" poster="static/videos/dance-step.jpg" src="static/videos/dance-step.mp4"></video>
+              <figcaption>Dance step</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
+              <video controls muted playsinline preload="none" controlslist="nodownload"
+                aria-label="Half squat" poster="static/videos/half-squat.jpg" src="static/videos/half-squat.mp4"></video>
+              <figcaption>Half squat</figcaption>
             </figure>
           </div>
         </div>
       </section>
 
-      <section class="section" id="simulation">
-        <div class="container">
-          <p class="section-index">Motion reference comparisons</p>
-          <h2 class="title is-3">Human motion → robot references</h2>
-          <p class="demo-intro section-intro">
-            Four qualitative reference replays compare the source human motion
-            with GMR, NMR, and SMR. These visualize the generated motion
-            references, separately from the frozen-controller completion results
-            above.
-          </p>
-          <div class="demo-grid">
-            <figure class="demo-card">
-              <video
-                controls
-                muted
-                playsinline
-                preload="none"
-                poster="static/videos/simulation-1.jpg"
-                src="static/videos/simulation-1.mp4"
-                aria-label="Simulation reference comparison 1: human, GMR, NMR and SMR"
-              >
-                <a href="static/videos/simulation-1.mp4">Download video</a>
-              </video>
-              <figcaption>
-                <span class="demo-number">01</span>
-                <div>
-                  <h3>Reference comparison 1</h3>
-                  <p>Human · GMR · NMR · SMR</p>
-                </div>
-              </figcaption>
-            </figure>
-            <figure class="demo-card">
-              <video
-                controls
-                muted
-                playsinline
-                preload="none"
-                poster="static/videos/simulation-2.jpg"
-                src="static/videos/simulation-2.mp4"
-                aria-label="Simulation reference comparison 2: human, GMR, NMR and SMR"
-              >
-                <a href="static/videos/simulation-2.mp4">Download video</a>
-              </video>
-              <figcaption>
-                <span class="demo-number">02</span>
-                <div>
-                  <h3>Reference comparison 2</h3>
-                  <p>Human · GMR · NMR · SMR</p>
-                </div>
-              </figcaption>
-            </figure>
-            <figure class="demo-card">
-              <video
-                controls
-                muted
-                playsinline
-                preload="none"
-                poster="static/videos/simulation-3.jpg"
-                src="static/videos/simulation-3.mp4"
-                aria-label="Simulation reference comparison 3: human, GMR, NMR and SMR"
-              >
-                <a href="static/videos/simulation-3.mp4">Download video</a>
-              </video>
-              <figcaption>
-                <span class="demo-number">03</span>
-                <div>
-                  <h3>Reference comparison 3</h3>
-                  <p>Human · GMR · NMR · SMR</p>
-                </div>
-              </figcaption>
-            </figure>
-            <figure class="demo-card">
-              <video
-                controls
-                muted
-                playsinline
-                preload="none"
-                poster="static/videos/simulation-4.jpg"
-                src="static/videos/simulation-4.mp4"
-                aria-label="Simulation reference comparison 4: human, GMR, NMR and SMR"
-              >
-                <a href="static/videos/simulation-4.mp4">Download video</a>
-              </video>
-              <figcaption>
-                <span class="demo-number">04</span>
-                <div>
-                  <h3>Reference comparison 4</h3>
-                  <p>Human · GMR · NMR · SMR</p>
-                </div>
-              </figcaption>
-            </figure>
-          </div>
-          <p class="media-note">
-            Videos retain their embedded panel labels. The bottom-right
-            NeuralRetarget panel denotes SMR. Playback timing is preserved
-            from the supplied clips.
-          </p>
-        </div>
-      </section>
       <section class="section" id="demos">
         <div class="container">
-          <p class="section-index">Streaming / physical deployment</p>
-          <h2 class="title is-3">Streaming on a physical Unitree G1</h2>
-          <p class="demo-intro section-intro">
-            Human motion is translated into robot references for execution
-            through MimicLite. The recordings below compare GMR-driven and
-            SMR-driven execution across three demonstrations.
-          </p>
-          <p class="media-note">
-            GMR and SMR are independent recordings. Each clip has its own
-            playback controls; they are qualitative examples, not synchronized
-            trials or an additional success-rate evaluation.
-          </p>
-          <article class="comparison-group">
-            <header class="comparison-heading">
-              <span class="demo-number">01</span>
-              <div>
-                <h3>Upper-body motion</h3>
-                <p>Streaming arm motion from a human operator to Unitree G1.</p>
-              </div>
-            </header>
-            <div class="comparison-grid">
-              <figure class="demo-card">
-                <div class="method-label gmr">GMR</div>
-                <video
-                  controls
-                  muted
-                  playsinline
-                  preload="none"
-                  poster="static/videos/arms-gmr.jpg"
-                  src="static/videos/arms-gmr.mp4"
-                  aria-label="GMR: Upper-body motion"
-                >
-                  <a href="static/videos/arms-gmr.mp4">Download video</a>
-                </video>
-                <figcaption>
-                  <p>Physical Unitree G1 · independent recording</p>
-                </figcaption>
-              </figure>
-              <figure class="demo-card">
-                <div class="method-label smr">SMR (Ours)</div>
-                <video
-                  controls
-                  muted
-                  playsinline
-                  preload="none"
-                  poster="static/videos/arms-smr.jpg"
-                  src="static/videos/arms-smr.mp4"
-                  aria-label="SMR: Upper-body motion"
-                >
-                  <a href="static/videos/arms-smr.mp4">Download video</a>
-                </video>
-                <figcaption>
-                  <p>Physical Unitree G1 · independent recording</p>
-                </figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="comparison-group">
-            <header class="comparison-heading">
-              <span class="demo-number">02</span>
-              <div>
-                <h3>Crouching &amp; kneeling</h3>
-                <p>Lower-body transitions with coordinated arm motion.</p>
-              </div>
-            </header>
-            <div class="comparison-grid">
-              <figure class="demo-card">
-                <div class="method-label gmr">GMR</div>
-                <video
-                  controls
-                  muted
-                  playsinline
-                  preload="none"
-                  poster="static/videos/kneeling-gmr.jpg"
-                  src="static/videos/kneeling-gmr.mp4"
-                  aria-label="GMR: Crouching &amp; kneeling"
-                >
-                  <a href="static/videos/kneeling-gmr.mp4">Download video</a>
-                </video>
-                <figcaption>
-                  <p>Physical Unitree G1 · independent recording</p>
-                </figcaption>
-              </figure>
-              <figure class="demo-card">
-                <div class="method-label smr">SMR (Ours)</div>
-                <video
-                  controls
-                  muted
-                  playsinline
-                  preload="none"
-                  poster="static/videos/kneeling-smr.jpg"
-                  src="static/videos/kneeling-smr.mp4"
-                  aria-label="SMR: Crouching &amp; kneeling"
-                >
-                  <a href="static/videos/kneeling-smr.mp4">Download video</a>
-                </video>
-                <figcaption>
-                  <p>Physical Unitree G1 · independent recording</p>
-                </figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="comparison-group">
-            <header class="comparison-heading">
-              <span class="demo-number">03</span>
-              <div>
-                <h3>Additional demo: motion with a hand-held bag</h3>
-                <p>Upper-body motion while the robot holds a bag.</p>
-              </div>
-            </header>
-            <div class="comparison-grid">
-              <figure class="demo-card">
-                <div class="method-label gmr">GMR</div>
-                <video
-                  controls
-                  muted
-                  playsinline
-                  preload="none"
-                  poster="static/videos/bag-gmr.jpg"
-                  src="static/videos/bag-gmr.mp4"
-                  aria-label="GMR: Motion with a hand-held bag"
-                >
-                  <a href="static/videos/bag-gmr.mp4">Download video</a>
-                </video>
-                <figcaption>
-                  <p>Physical Unitree G1 · independent recording</p>
-                </figcaption>
-              </figure>
-              <figure class="demo-card">
-                <div class="method-label smr">SMR (Ours)</div>
-                <video
-                  controls
-                  muted
-                  playsinline
-                  preload="none"
-                  poster="static/videos/bag-smr.jpg"
-                  src="static/videos/bag-smr.mp4"
-                  aria-label="SMR: Motion with a hand-held bag"
-                >
-                  <a href="static/videos/bag-smr.mp4">Download video</a>
-                </video>
-                <figcaption>
-                  <p>Physical Unitree G1 · independent recording</p>
-                </figcaption>
-              </figure>
-            </div>
-          </article>
+          <p class="section-index">Real robot</p>
+          <h2 class="title is-3">Streaming teleoperation on Unitree G1</h2>
+          <p class="section-intro">SMR translates the operator’s movements into references for the G1. The five clips show the robot moving its arms, kneeling, moving a pillow on a bed, walking with a bag and handling a cloth at a washing machine.</p>
+          <div class="demo-grid teleoperation">
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Arms"
+                aria-label="Arm motion" poster="static/videos/arms-smr.jpg?v=3" src="static/videos/arms-smr.mp4?v=3"></video>
+              <figcaption>Arm motion</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Kneeling"
+                aria-label="Kneeling" poster="static/videos/kneeling-smr.jpg?v=3" src="static/videos/kneeling-smr.mp4?v=3"></video>
+              <figcaption>Kneeling</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Pillow"
+                aria-label="Moving a pillow" poster="static/videos/pillow.jpg" src="static/videos/pillow.mp4"></video>
+              <figcaption>Moving a pillow</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Bag"
+                aria-label="Carrying a bag" poster="static/videos/bag.jpg" src="static/videos/bag.mp4"></video>
+              <figcaption>Carrying a bag</figcaption>
+            </figure>
+            <figure class="demo-card">
+              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Washer"
+                aria-label="Handling a cloth at the washer" poster="static/videos/washer.jpg" src="static/videos/washer.mp4"></video>
+              <figcaption>Handling a cloth at the washer</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
       <section class="section" id="BibTeX">
         <div class="container is-max-desktop">
           <div class="columns is-centered">
             <div class="column is-four-fifths">
-              <p class="section-index">06 / Citation</p>
               <div class="bibtex-header">
                 <h2 class="title is-3">BibTeX</h2>
                 <button
@@ -789,15 +609,14 @@
                   onclick="copyBibTeX()"
                   aria-label="Copy BibTeX citation"
                 >
-                  <span class="copy-text">Copy</span>
+                  <span class="copy-text" aria-live="polite">Copy</span>
                 </button>
               </div>
               <pre><code id="bibtex-code">@article{gu2026smr,
-  title         = {SMR: Learning streaming motion retargeting for humanoids from human semantic},
-  author        = {Gu, Chun and Zhang, Juntong and Li, Jingyu and Zhang, Li},
-  journal       = {arXiv preprint arXiv:2610.29169},
-  year          = {2026},
-  url           = {https://arxiv.org/abs/2610.29169}
+  title={SMR: Learning Streaming Motion Retargeting from Human Motion Semantics},
+  author={Gu, Chun and Zhang, Juntong and Li, Jingyu and Zhang, Li},
+  journal={arXiv preprint},
+  year={2026},
 }</code></pre>
             </div>
           </div>
@@ -805,12 +624,18 @@
       </section>
     </main>
 
+    <dialog id="figure-viewer" aria-label="Enlarged figure">
+      <div class="viewer-tools">
+        <button type="button" id="zoom-toggle" aria-pressed="false">Zoom in</button>
+        <button type="button" id="close-viewer" autofocus>Close ×</button>
+      </div>
+      <div class="viewer-scroll" tabindex="0"><img alt="" /></div>
+    </dialog>
     <footer class="footer">
       <div class="container is-max-desktop">
         <div class="content has-text-centered">
           <p>
-            SMR: Learning streaming motion retargeting for humanoids from human
-            semantic.
+            SMR: Learning Streaming Motion Retargeting from Human Motion Semantics
           </p>
           <p>
             Page design inspired by the

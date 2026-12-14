@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const video = document.getElementById("hero-video");
   const playback = document.getElementById("hero-playback");
   const error = document.getElementById("hero-video-error");
-  const selectors = document.querySelectorAll("[data-clip]");
+  const picker = document.querySelector(".rollout-selector");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let wantsPlayback = !reducedMotion.matches && !navigator.connection?.saveData;
   let visible = true;
@@ -117,22 +117,26 @@ document.addEventListener("DOMContentLoaded", () => {
     wantsPlayback = video.paused;
     playWhenVisible();
   });
-  selectors.forEach((button) =>
+  document.querySelectorAll("#demos video[data-label]").forEach(clip => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = clip.dataset.label;
+    button.setAttribute("aria-pressed", String(video.src === clip.src));
     button.addEventListener("click", () => {
-      selectors.forEach((item) => {
-        const active = item === button;
-        item.classList.toggle("active", active);
-        item.setAttribute("aria-pressed", String(active));
-      });
+      for (const item of picker.children) {
+        item.setAttribute("aria-pressed", String(button === item));
+      }
+      document.getElementById("hero-clip-label").textContent = clip.getAttribute("aria-label");
+      if (video.src === clip.src && !video.error) return;
       error.hidden = true;
       video.pause();
-      video.poster = `static/videos/${button.dataset.clip}.jpg`;
-      video.src = `static/videos/${button.dataset.clip}.mp4`;
-      document.getElementById("hero-clip-label").textContent =
-        button.dataset.label;
+      video.poster = clip.poster;
+      video.src = clip.src;
       video.load();
-    }),
-  );
+      playWhenVisible();
+    });
+    picker.append(button);
+  });
   new IntersectionObserver(
     (entries) => {
       visible = entries[0].isIntersecting;
@@ -147,4 +151,40 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   updateLabel();
   playWhenVisible();
+});
+
+// Fit the entire figure first. A second click exposes native detail on narrow screens.
+const viewer = document.getElementById("figure-viewer");
+const zoom = document.getElementById("zoom-toggle");
+const enlarged = viewer.querySelector("img");
+const viewport = viewer.querySelector(".viewer-scroll");
+function setZoom(active) {
+  viewer.classList.toggle("zoomed", active);
+  zoom.setAttribute("aria-pressed", String(active));
+  zoom.textContent = active ? "Fit image" : "Zoom in";
+  viewport.scrollTo(0, 0);
+}
+function toggleZoom() {
+  setZoom(!viewer.classList.contains("zoomed"));
+}
+document.querySelectorAll(".figure-frame img").forEach(img => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "figure-trigger";
+  button.setAttribute("aria-label", "Enlarge " + img.alt);
+  button.setAttribute("aria-haspopup", "dialog");
+  img.replaceWith(button);
+  button.append(img);
+  button.addEventListener("click", () => {
+    enlarged.src = img.src;
+    enlarged.alt = img.alt;
+    viewer.showModal();
+    setZoom(false);
+  });
+});
+zoom.addEventListener("click", toggleZoom);
+enlarged.addEventListener("click", toggleZoom);
+document.getElementById("close-viewer").addEventListener("click", () => viewer.close());
+viewer.addEventListener("click", event => {
+  if (event.target === viewer || event.target === viewport) viewer.close();
 });

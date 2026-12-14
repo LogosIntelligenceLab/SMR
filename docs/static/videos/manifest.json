@@ -1,124 +1,275 @@
-{
-  "ppt": "SMR_presentation_v8.pptx",
-  "notes": "PPT embedded sources only; slide crops retained; no retiming. Hardware clips are independent recordings. Demo audio removed.",
-  "videos": [
-    {
-      "file": "simulation-1.mp4",
-      "slide": 6,
-      "ppt_member": "ppt/media/media6.mp4",
-      "crop": {},
-      "source_sha256": "091326e5fbb9bf95a0191ea10620894c9ed15086180c944860656025b4fee7bc",
-      "source_bytes": 2244547,
-      "web_bytes": 305164,
-      "source_video_info": "Duration: 00:00:04.00, start: 0.000000, bitrate: 4489 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x960, 4486 kb/s, 10 fps, 10 tbr, 10240 tbn (default)"
+[
+  {
+    "file": "arms-smr.mp4",
+    "source": "ppt/media/smr-arms-smr.mp4",
+    "sha256": "12fa7b901f7d8a5ff1845ba186d54cac1df197ed957c1d5f085081710995dfe6",
+    "source_bytes": 1806787,
+    "web_bytes": 838164,
+    "source_video": {
+      "width": 1280,
+      "height": 720,
+      "avg_frame_rate": "30/1",
+      "duration": "5.766667",
+      "nb_frames": "173"
     },
-    {
-      "file": "simulation-2.mp4",
-      "slide": 6,
-      "ppt_member": "ppt/media/media7.mp4",
-      "crop": {},
-      "source_sha256": "9249f609d6d3f03a0047e5a25513e2b4e489f389fd9f7cd656b6125c3b2b3f6c",
-      "source_bytes": 7439116,
-      "web_bytes": 1075904,
-      "source_video_info": "Duration: 00:00:11.90, start: 0.000000, bitrate: 5001 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x960, 4999 kb/s, 10 fps, 10 tbr, 10240 tbn (default)"
-    },
-    {
-      "file": "simulation-3.mp4",
-      "slide": 7,
-      "ppt_member": "ppt/media/media10.mp4",
-      "crop": {},
-      "source_sha256": "70ba88d097ccfb3f18b8abd9d0518f1f14905867b2febc9b1ba942232772bf8d",
-      "source_bytes": 8293170,
-      "web_bytes": 968764,
-      "source_video_info": "Duration: 00:00:10.20, start: 0.000000, bitrate: 6504 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x960, 6502 kb/s, 10 fps, 10 tbr, 10240 tbn (default)"
-    },
-    {
-      "file": "simulation-4.mp4",
-      "slide": 7,
-      "ppt_member": "ppt/media/media11.mp4",
-      "crop": {},
-      "source_sha256": "0de044d1c791c52b4ea2c362527209b76e4a277083b39efc1dd0ee59e8057e39",
-      "source_bytes": 3331961,
-      "web_bytes": 384601,
-      "source_video_info": "Duration: 00:00:05.60, start: 0.000000, bitrate: 4759 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x960, 4757 kb/s, 10 fps, 10 tbr, 10240 tbn (default)"
-    },
-    {
-      "file": "arms-gmr.mp4",
-      "slide": 8,
-      "ppt_member": "ppt/media/media13.mp4",
-      "crop": {
-        "l": "18608",
-        "r": "3906"
-      },
-      "source_sha256": "8a4e9a1695573a3d04161e07651c0e4219bdacef424ca580b51506bca3dfce72",
-      "source_bytes": 4905985,
-      "web_bytes": 700008,
-      "source_video_info": "Duration: 00:00:05.24, start: 0.000000, bitrate: 7497 kb/s\nStream #0:1[0x2](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 7399 kb/s, 30.02 fps, 30 tbr, 600 tbn (default)"
-    },
-    {
-      "file": "arms-smr.mp4",
-      "slide": 8,
-      "ppt_member": "ppt/media/media14.mp4",
-      "crop": {
-        "l": "12816",
-        "r": "2947"
-      },
-      "source_sha256": "4b4c123cb8b48554956f2ab0887857ee7004ad46f49fbd75aa27da8de694c197",
-      "source_bytes": 5310571,
-      "web_bytes": 901547,
-      "source_video_info": "Duration: 00:00:05.68, start: 0.000000, bitrate: 7477 kb/s\nStream #0:1[0x2](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 7338 kb/s, 30.12 fps, 30 tbr, 600 tbn (default)"
-    },
-    {
-      "file": "kneeling-gmr.mp4",
-      "slide": 9,
-      "ppt_member": "ppt/media/media16.mp4",
-      "crop": {
-        "l": "15186",
-        "r": "8924"
-      },
-      "source_sha256": "df81ba3a44ea4bc8b6b2310cf5bf3942cf651ebbf9bae002d33d4d3b753894c4",
-      "source_bytes": 8817262,
-      "web_bytes": 1377671,
-      "source_video_info": "Duration: 00:00:09.63, start: 0.000000, bitrate: 7328 kb/s\nStream #0:1[0x2](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 7273 kb/s, 29.40 fps, 30 tbr, 600 tbn (default)"
-    },
-    {
-      "file": "kneeling-smr.mp4",
-      "slide": 9,
-      "ppt_member": "ppt/media/media17.mp4",
-      "crop": {
-        "l": "15625",
-        "r": "13282"
-      },
-      "source_sha256": "67de6875aac14aa8db8770c8109031cbfb7824e59f1301a4c561dd9c8533d328",
-      "source_bytes": 11404486,
-      "web_bytes": 1713545,
-      "source_video_info": "Duration: 00:00:12.38, start: 0.000000, bitrate: 7368 kb/s\nStream #0:1[0x2](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 7260 kb/s, 29.60 fps, 30 tbr, 600 tbn (default)"
-    },
-    {
-      "file": "bag-gmr.mp4",
-      "slide": 10,
-      "ppt_member": "ppt/media/media19.mp4",
-      "crop": {
-        "l": "15625",
-        "r": "10404"
-      },
-      "source_sha256": "0bc37b43f9ba99804f1f7c0d6be95b7fbe5a7960ca883ea1cba6a1962c494594",
-      "source_bytes": 3767068,
-      "web_bytes": 489803,
-      "source_video_info": "Duration: 00:00:04.46, start: 0.000000, bitrate: 6752 kb/s\nStream #0:1[0x2](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720, 6652 kb/s, 30.02 fps, 30 tbr, 600 tbn (default)"
-    },
-    {
-      "file": "bag-smr.mp4",
-      "slide": 10,
-      "ppt_member": "ppt/media/media20.MOV",
-      "crop": {
-        "l": "15625",
-        "r": "13360"
-      },
-      "source_sha256": "8c706efa568a8d24da8c7041093b7eb7b7c505bed76c10be26b9a9126f378b9c",
-      "source_bytes": 30272313,
-      "web_bytes": 760741,
-      "source_video_info": "Duration: 00:00:05.33, start: 0.000000, bitrate: 45436 kb/s\nStream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160, 44720 kb/s, 30 fps, 30 tbr, 600 tbn (default)"
+    "web_video": {
+      "width": 1280,
+      "height": 720,
+      "avg_frame_rate": "30/1",
+      "duration": "5.766667",
+      "nb_frames": "173"
     }
-  ]
-}
+  },
+  {
+    "file": "bag.mp4",
+    "source": "ppt/media/smr-bag.mp4",
+    "sha256": "a32799b79a506c282da8ee34455382041fb2c22670c9c53fe8bdb7f7f3ef83cf",
+    "source_bytes": 5610530,
+    "web_bytes": 4305874,
+    "source_video": {
+      "width": 1440,
+      "height": 810,
+      "avg_frame_rate": "30/1",
+      "duration": "30.133333",
+      "nb_frames": "904"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 720,
+      "avg_frame_rate": "30/1",
+      "duration": "30.133333",
+      "nb_frames": "904"
+    }
+  },
+  {
+    "file": "dance-step.mp4",
+    "source": "ppt/media/smr-dance_step.mp4",
+    "sha256": "8bf8b2bd1813371d6a35f79014296377ecf834ff78fe63a195596012a3febad8",
+    "source_bytes": 1087091,
+    "web_bytes": 227396,
+    "source_video": {
+      "width": 2304,
+      "height": 512,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 284,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    }
+  },
+  {
+    "file": "floor-support.mp4",
+    "source": "ppt/media/smr-floor_support.mp4",
+    "sha256": "54255f7499d9ccd300ef4f61543f9d016aac783a64d77aba7f4199f7fefa8424",
+    "source_bytes": 1109465,
+    "web_bytes": 245006,
+    "source_video": {
+      "width": 2304,
+      "height": 512,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 284,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    }
+  },
+  {
+    "file": "half-squat.mp4",
+    "source": "ppt/media/smr-half_squat.mp4",
+    "sha256": "dfc0adbc4760061edaa8fd7bf4a399222d7d3d9ec5c025d13b1307803a4e36cb",
+    "source_bytes": 1114681,
+    "web_bytes": 236730,
+    "source_video": {
+      "width": 2304,
+      "height": 512,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 284,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    }
+  },
+  {
+    "file": "kneeling-smr.mp4",
+    "source": "ppt/media/smr-kneeling-smr.mp4",
+    "sha256": "0ac5a0486176bbea790003e18670457e119e0e806c45bb28afb93e06b07380bd",
+    "source_bytes": 6170869,
+    "web_bytes": 2793995,
+    "source_video": {
+      "width": 1280,
+      "height": 720,
+      "avg_frame_rate": "30/1",
+      "duration": "21.266667",
+      "nb_frames": "638"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 720,
+      "avg_frame_rate": "30/1",
+      "duration": "21.266667",
+      "nb_frames": "638"
+    }
+  },
+  {
+    "file": "lafan-getup.mp4",
+    "source": "ppt/media/smr-lafan_getup.mp4",
+    "sha256": "e10dd8971a18cb908f15c3bc5430c5dd983187c2a3ea08cdb6ccb85c31147193",
+    "source_bytes": 2887084,
+    "web_bytes": 1030989,
+    "source_video": {
+      "width": 1600,
+      "height": 960,
+      "avg_frame_rate": "25/1",
+      "duration": "10.000000",
+      "nb_frames": "250"
+    },
+    "web_video": {
+      "width": 1200,
+      "height": 720,
+      "avg_frame_rate": "25/1",
+      "duration": "10.000000",
+      "nb_frames": "250"
+    }
+  },
+  {
+    "file": "overhead-reach.mp4",
+    "source": "ppt/media/smr-overhead_reach.mp4",
+    "sha256": "b7a4e8d0c2f611e8052f62efa07feb0d952779ba79498c3631ecc670a99d7c1d",
+    "source_bytes": 1364283,
+    "web_bytes": 333011,
+    "source_video": {
+      "width": 2304,
+      "height": 512,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 284,
+      "avg_frame_rate": "25/1",
+      "duration": "3.600000",
+      "nb_frames": "90"
+    }
+  },
+  {
+    "file": "pillow.mp4",
+    "source": "ppt/media/smr-pillow.mp4",
+    "sha256": "56b997c6884fbc0587da39a5c462ea21984de7b08c5b7661006896fb5d670c66",
+    "source_bytes": 2658776,
+    "web_bytes": 1938969,
+    "source_video": {
+      "width": 1440,
+      "height": 810,
+      "avg_frame_rate": "30/1",
+      "duration": "14.066667",
+      "nb_frames": "422"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 720,
+      "avg_frame_rate": "30/1",
+      "duration": "14.066667",
+      "nb_frames": "422"
+    }
+  },
+  {
+    "file": "spin-kick.mp4",
+    "source": "ppt/media/smr-spin_kick.mp4",
+    "sha256": "302d29732fc7f08ac2c2c370225273dfe0a161e5b67da439481ec5706eeba6ab",
+    "source_bytes": 1489332,
+    "web_bytes": 578820,
+    "source_video": {
+      "width": 1600,
+      "height": 960,
+      "avg_frame_rate": "25/1",
+      "duration": "4.680000",
+      "nb_frames": "117"
+    },
+    "web_video": {
+      "width": 1200,
+      "height": 720,
+      "avg_frame_rate": "25/1",
+      "duration": "4.680000",
+      "nb_frames": "117"
+    }
+  },
+  {
+    "file": "tiger-roll.mp4",
+    "source": "ppt/media/smr-tiger_roll.mp4",
+    "sha256": "50c9e8ff87af285cd4933d0e1ecb040f60b7bf7e11a196f263bf59c9f508a207",
+    "source_bytes": 1903844,
+    "web_bytes": 713177,
+    "source_video": {
+      "width": 1600,
+      "height": 960,
+      "avg_frame_rate": "25/1",
+      "duration": "6.080000",
+      "nb_frames": "152"
+    },
+    "web_video": {
+      "width": 1200,
+      "height": 720,
+      "avg_frame_rate": "25/1",
+      "duration": "6.080000",
+      "nb_frames": "152"
+    }
+  },
+  {
+    "file": "washer.mp4",
+    "source": "ppt/media/smr-washer.mp4",
+    "sha256": "a9715d577f70552a7f3dd15fd5ec3b8f5cf7384b28c1841740f1ee6f481f9a27",
+    "source_bytes": 6664377,
+    "web_bytes": 3705147,
+    "source_video": {
+      "width": 1440,
+      "height": 810,
+      "avg_frame_rate": "30/1",
+      "duration": "36.033333",
+      "nb_frames": "1081"
+    },
+    "web_video": {
+      "width": 1280,
+      "height": 720,
+      "avg_frame_rate": "30/1",
+      "duration": "36.033333",
+      "nb_frames": "1081"
+    }
+  },
+  {
+    "file": "webster-flip.mp4",
+    "source": "ppt/media/smr-webster_flip.mp4",
+    "sha256": "e1f990826c5769bd332ca76e66444b7ef06ea6c1afa006fd085ba3cd13d4d58f",
+    "source_bytes": 2515644,
+    "web_bytes": 942216,
+    "source_video": {
+      "width": 1600,
+      "height": 960,
+      "avg_frame_rate": "25/1",
+      "duration": "7.840000",
+      "nb_frames": "196"
+    },
+    "web_video": {
+      "width": 1200,
+      "height": 720,
+      "avg_frame_rate": "25/1",
+      "duration": "7.840000",
+      "nb_frames": "196"
+    }
+  }
+]
