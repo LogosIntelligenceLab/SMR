@@ -37,31 +37,39 @@ def probe(path):
 
 # Poster timestamps in seconds, relative to each selected excerpt.
 COMPARISONS = {"crawl": 2.0, "high-reach": 1.6, "squat-turn": 2.1, "floor-sit": 3.56}
-DECK_CLIPS = {"arms-smr", "bag", "kneeling-smr", "pillow", "washer",
-              "lafan-getup", "spin-kick", "tiger-roll", "webster-flip"}
+# Average bitrates in kb/s for two-pass encoding of the hardware recordings.
+HARDWARE_RATES = {"pillow": 650, "bag": 620, "washer": 520, "arms-smr": 650, "kneeling-smr": 605}
+CHALLENGES = {"lafan-getup", "spin-kick", "tiger-roll", "webster-flip"}
+DECK_CLIPS = set(HARDWARE_RATES) | CHALLENGES
 
 
 def encode(src, source, slug):
     dest = STATIC / "videos" / (slug + ".mp4")
     dest.parent.mkdir(parents=True, exist_ok=True)
     info = probe(src)
-    # Narrow line work in the reference panels needs less quantization.
-    crf = "19" if info["height"] in (512, 960) else "24"
     ffmpeg = ["ffmpeg", "-nostdin", "-v", "error", "-y"]
-    limits = []
-    if info["height"] == 810:
-        crf = "26"
-        limits = ["-maxrate", "1150k", "-bufsize", "2300k"]
-    scale = "scale=w='min(iw,1280)':h='min(ih,720)':force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos"
-    preset = "slow"
-    if slug in COMPARISONS:
-        crf, preset = "19", "medium"
-        scale = "scale=1920:-2:flags=lanczos"
-    subprocess.run(ffmpeg + [
-        "-i", str(src), "-map", "0:v:0", "-an", "-vf",
-        scale, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", preset, "-crf", crf, *limits,
-        "-fps_mode", "passthrough", "-movflags", "+faststart", str(dest)
-    ], check=True)
+    if slug in HARDWARE_RATES:
+        size = "960:540"
+    elif slug in COMPARISONS:
+        size = "1280:-2"
+    else:
+        size = "880:528"
+    args = ffmpeg + [
+        "-threads", "2", "-i", str(src), "-map", "0:v:0", "-an",
+        "-vf", f"scale={size}:flags=lanczos", "-c:v", "libx264", "-threads", "4",
+        "-preset", "slow", "-pix_fmt", "yuv420p", "-fps_mode", "passthrough"
+    ]
+    output = ["-movflags", "+faststart", str(dest)]
+    if slug in HARDWARE_RATES:
+        rate = HARDWARE_RATES[slug]
+        with tempfile.TemporaryDirectory() as tmp:
+            args += ["-b:v", f"{rate}k", "-maxrate", f"{round(rate * 1.35)}k",
+                     "-bufsize", f"{rate * 2}k", "-passlogfile", str(Path(tmp) / slug)]
+            subprocess.run(args + ["-pass", "1", "-f", "null", "-"], check=True)
+            subprocess.run(args + ["-pass", "2"] + output, check=True)
+    else:
+        crf = "23" if slug in COMPARISONS else "22"
+        subprocess.run(args + ["-crf", crf] + output, check=True)
     out = probe(dest)
     for key in ("avg_frame_rate", "nb_frames", "duration"):
         if info[key] != out[key]:

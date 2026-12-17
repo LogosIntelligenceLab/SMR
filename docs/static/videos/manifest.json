@@ -4,7 +4,7 @@
     "source": "ppt/media/smr-arms-smr.mp4",
     "sha256": "12fa7b901f7d8a5ff1845ba186d54cac1df197ed957c1d5f085081710995dfe6",
     "source_bytes": 1806787,
-    "web_bytes": 838164,
+    "web_bytes": 475097,
     "source_video": {
       "width": 1280,
       "height": 720,
@@ -13,8 +13,8 @@
       "nb_frames": "173"
     },
     "web_video": {
-      "width": 1280,
-      "height": 720,
+      "width": 960,
+      "height": 540,
       "avg_frame_rate": "30/1",
       "duration": "5.766667",
       "nb_frames": "173"
@@ -25,7 +25,7 @@
     "source": "ppt/media/smr-bag.mp4",
     "sha256": "a32799b79a506c282da8ee34455382041fb2c22670c9c53fe8bdb7f7f3ef83cf",
     "source_bytes": 5610530,
-    "web_bytes": 4305874,
+    "web_bytes": 2375005,
     "source_video": {
       "width": 1440,
       "height": 810,
@@ -34,8 +34,8 @@
       "nb_frames": "904"
     },
     "web_video": {
-      "width": 1280,
-      "height": 720,
+      "width": 960,
+      "height": 540,
       "avg_frame_rate": "30/1",
       "duration": "30.133333",
       "nb_frames": "904"
@@ -46,7 +46,7 @@
     "source": "ppt/media/smr-kneeling-smr.mp4",
     "sha256": "0ac5a0486176bbea790003e18670457e119e0e806c45bb28afb93e06b07380bd",
     "source_bytes": 6170869,
-    "web_bytes": 2793995,
+    "web_bytes": 1621522,
     "source_video": {
       "width": 1280,
       "height": 720,
@@ -55,8 +55,8 @@
       "nb_frames": "638"
     },
     "web_video": {
-      "width": 1280,
-      "height": 720,
+      "width": 960,
+      "height": 540,
       "avg_frame_rate": "30/1",
       "duration": "21.266667",
       "nb_frames": "638"
@@ -67,7 +67,7 @@
     "source": "ppt/media/smr-lafan_getup.mp4",
     "sha256": "e10dd8971a18cb908f15c3bc5430c5dd983187c2a3ea08cdb6ccb85c31147193",
     "source_bytes": 2887084,
-    "web_bytes": 1030989,
+    "web_bytes": 443447,
     "source_video": {
       "width": 1600,
       "height": 960,
@@ -76,8 +76,8 @@
       "nb_frames": "250"
     },
     "web_video": {
-      "width": 1200,
-      "height": 720,
+      "width": 880,
+      "height": 528,
       "avg_frame_rate": "25/1",
       "duration": "10.000000",
       "nb_frames": "250"
@@ -88,7 +88,7 @@
     "source": "ppt/media/smr-pillow.mp4",
     "sha256": "56b997c6884fbc0587da39a5c462ea21984de7b08c5b7661006896fb5d670c66",
     "source_bytes": 2658776,
-    "web_bytes": 1938969,
+    "web_bytes": 1153090,
     "source_video": {
       "width": 1440,
       "height": 810,
@@ -97,8 +97,8 @@
       "nb_frames": "422"
     },
     "web_video": {
-      "width": 1280,
-      "height": 720,
+      "width": 960,
+      "height": 540,
       "avg_frame_rate": "30/1",
       "duration": "14.066667",
       "nb_frames": "422"
@@ -109,7 +109,7 @@
     "source": "ppt/media/smr-spin_kick.mp4",
     "sha256": "302d29732fc7f08ac2c2c370225273dfe0a161e5b67da439481ec5706eeba6ab",
     "source_bytes": 1489332,
-    "web_bytes": 578820,
+    "web_bytes": 271176,
     "source_video": {
       "width": 1600,
       "height": 960,
@@ -118,8 +118,8 @@
       "nb_frames": "117"
     },
     "web_video": {
-      "width": 1200,
-      "height": 720,
+      "width": 880,
+      "height": 528,
       "avg_frame_rate": "25/1",
       "duration": "4.680000",
       "nb_frames": "117"
@@ -130,7 +130,7 @@
     "source": "ppt/media/smr-tiger_roll.mp4",
     "sha256": "50c9e8ff87af285cd4933d0e1ecb040f60b7bf7e11a196f263bf59c9f508a207",
     "source_bytes": 1903844,
-    "web_bytes": 713177,
+    "web_bytes": 316935,
     "source_video": {
       "width": 1600,
       "height": 960,
@@ -139,8 +139,8 @@
       "nb_frames": "152"
     },
     "web_video": {
-      "width": 1200,
-      "height": 720,
+      "width": 880,
+      "height": 528,
       "avg_frame_rate": "25/1",
       "duration": "6.080000",
       "nb_frames": "152"
@@ -151,7 +151,7 @@
     "source": "ppt/media/smr-washer.mp4",
     "sha256": "a9715d577f70552a7f3dd15fd5ec3b8f5cf7384b28c1841740f1ee6f481f9a27",
     "source_bytes": 6664377,
-    "web_bytes": 3705147,
+    "web_bytes": 2359211,
     "source_video": {
       "width": 1440,
       "height": 810,
@@ -160,8 +160,8 @@
       "nb_frames": "1081"
     },
     "web_video": {
-      "width": 1280,
-      "height": 720,
+      "width": 960,
+      "height": 540,
       "avg_frame_rate": "30/1",
       "duration": "36.033333",
       "nb_frames": "1081"
@@ -172,7 +172,7 @@
     "source": "ppt/media/smr-webster_flip.mp4",
     "sha256": "e1f990826c5769bd332ca76e66444b7ef06ea6c1afa006fd085ba3cd13d4d58f",
     "source_bytes": 2515644,
-    "web_bytes": 942216,
+    "web_bytes": 418470,
     "source_video": {
       "width": 1600,
       "height": 960,
@@ -181,8 +181,8 @@
       "nb_frames": "196"
     },
     "web_video": {
-      "width": 1200,
-      "height": 720,
+      "width": 880,
+      "height": 528,
       "avg_frame_rate": "25/1",
       "duration": "7.840000",
       "nb_frames": "196"
@@ -193,7 +193,7 @@
     "source": "comparisons/crawl.mp4",
     "sha256": "93523e031fc1398e11eb7d235737549b2e77d5e7dff128b2029f37950853da25",
     "source_bytes": 7356380,
-    "web_bytes": 1347537,
+    "web_bytes": 402954,
     "source_video": {
       "width": 3840,
       "height": 540,
@@ -202,8 +202,8 @@
       "nb_frames": "230"
     },
     "web_video": {
-      "width": 1920,
-      "height": 270,
+      "width": 1280,
+      "height": 180,
       "avg_frame_rate": "50/1",
       "duration": "4.600000",
       "nb_frames": "230"
@@ -214,7 +214,7 @@
     "source": "comparisons/high-reach.mp4",
     "sha256": "ad8ab15ec88e576a55e1ca96d4ab33754bb526364ee8886a4367fc52bc7d21a5",
     "source_bytes": 3497296,
-    "web_bytes": 1425504,
+    "web_bytes": 342883,
     "source_video": {
       "width": 2560,
       "height": 640,
@@ -223,8 +223,8 @@
       "nb_frames": "220"
     },
     "web_video": {
-      "width": 1920,
-      "height": 480,
+      "width": 1280,
+      "height": 320,
       "avg_frame_rate": "50/1",
       "duration": "4.400000",
       "nb_frames": "220"
@@ -235,7 +235,7 @@
     "source": "comparisons/squat-turn.mp4",
     "sha256": "6e39ae6bd225342efd318bfcb16be304dad75a894939eb05668339b78b274055",
     "source_bytes": 3851258,
-    "web_bytes": 1516159,
+    "web_bytes": 373914,
     "source_video": {
       "width": 2560,
       "height": 640,
@@ -244,8 +244,8 @@
       "nb_frames": "200"
     },
     "web_video": {
-      "width": 1920,
-      "height": 480,
+      "width": 1280,
+      "height": 320,
       "avg_frame_rate": "50/1",
       "duration": "4.000000",
       "nb_frames": "200"
@@ -256,7 +256,7 @@
     "source": "comparisons/floor-sit.mp4",
     "sha256": "4ad9908c27e70e150de910a2abe1e49ce48a9ad55e7e18430f710822baaa6639",
     "source_bytes": 4284914,
-    "web_bytes": 1658868,
+    "web_bytes": 427506,
     "source_video": {
       "width": 2560,
       "height": 640,
@@ -265,8 +265,8 @@
       "nb_frames": "216"
     },
     "web_video": {
-      "width": 1920,
-      "height": 480,
+      "width": 1280,
+      "height": 320,
       "avg_frame_rate": "50/1",
       "duration": "4.320000",
       "nb_frames": "216"
