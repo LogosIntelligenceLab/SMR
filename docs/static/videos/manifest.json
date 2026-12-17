@@ -42,69 +42,6 @@
     }
   },
   {
-    "file": "dance-step.mp4",
-    "source": "ppt/media/smr-dance_step.mp4",
-    "sha256": "8bf8b2bd1813371d6a35f79014296377ecf834ff78fe63a195596012a3febad8",
-    "source_bytes": 1087091,
-    "web_bytes": 227396,
-    "source_video": {
-      "width": 2304,
-      "height": 512,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
-    },
-    "web_video": {
-      "width": 1280,
-      "height": 284,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
-    }
-  },
-  {
-    "file": "floor-support.mp4",
-    "source": "ppt/media/smr-floor_support.mp4",
-    "sha256": "54255f7499d9ccd300ef4f61543f9d016aac783a64d77aba7f4199f7fefa8424",
-    "source_bytes": 1109465,
-    "web_bytes": 245006,
-    "source_video": {
-      "width": 2304,
-      "height": 512,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
-    },
-    "web_video": {
-      "width": 1280,
-      "height": 284,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
-    }
-  },
-  {
-    "file": "half-squat.mp4",
-    "source": "ppt/media/smr-half_squat.mp4",
-    "sha256": "dfc0adbc4760061edaa8fd7bf4a399222d7d3d9ec5c025d13b1307803a4e36cb",
-    "source_bytes": 1114681,
-    "web_bytes": 236730,
-    "source_video": {
-      "width": 2304,
-      "height": 512,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
-    },
-    "web_video": {
-      "width": 1280,
-      "height": 284,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
-    }
-  },
-  {
     "file": "kneeling-smr.mp4",
     "source": "ppt/media/smr-kneeling-smr.mp4",
     "sha256": "0ac5a0486176bbea790003e18670457e119e0e806c45bb28afb93e06b07380bd",
@@ -144,27 +81,6 @@
       "avg_frame_rate": "25/1",
       "duration": "10.000000",
       "nb_frames": "250"
-    }
-  },
-  {
-    "file": "overhead-reach.mp4",
-    "source": "ppt/media/smr-overhead_reach.mp4",
-    "sha256": "b7a4e8d0c2f611e8052f62efa07feb0d952779ba79498c3631ecc670a99d7c1d",
-    "source_bytes": 1364283,
-    "web_bytes": 333011,
-    "source_video": {
-      "width": 2304,
-      "height": 512,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
-    },
-    "web_video": {
-      "width": 1280,
-      "height": 284,
-      "avg_frame_rate": "25/1",
-      "duration": "3.600000",
-      "nb_frames": "90"
     }
   },
   {
@@ -270,6 +186,90 @@
       "avg_frame_rate": "25/1",
       "duration": "7.840000",
       "nb_frames": "196"
+    }
+  },
+  {
+    "file": "crawl.mp4",
+    "source": "comparisons/crawl.mp4",
+    "sha256": "93523e031fc1398e11eb7d235737549b2e77d5e7dff128b2029f37950853da25",
+    "source_bytes": 7356380,
+    "web_bytes": 1347537,
+    "source_video": {
+      "width": 3840,
+      "height": 540,
+      "avg_frame_rate": "50/1",
+      "duration": "4.600000",
+      "nb_frames": "230"
+    },
+    "web_video": {
+      "width": 1920,
+      "height": 270,
+      "avg_frame_rate": "50/1",
+      "duration": "4.600000",
+      "nb_frames": "230"
+    }
+  },
+  {
+    "file": "high-reach.mp4",
+    "source": "comparisons/high-reach.mp4",
+    "sha256": "ad8ab15ec88e576a55e1ca96d4ab33754bb526364ee8886a4367fc52bc7d21a5",
+    "source_bytes": 3497296,
+    "web_bytes": 1425504,
+    "source_video": {
+      "width": 2560,
+      "height": 640,
+      "avg_frame_rate": "50/1",
+      "duration": "4.400000",
+      "nb_frames": "220"
+    },
+    "web_video": {
+      "width": 1920,
+      "height": 480,
+      "avg_frame_rate": "50/1",
+      "duration": "4.400000",
+      "nb_frames": "220"
+    }
+  },
+  {
+    "file": "squat-turn.mp4",
+    "source": "comparisons/squat-turn.mp4",
+    "sha256": "6e39ae6bd225342efd318bfcb16be304dad75a894939eb05668339b78b274055",
+    "source_bytes": 3851258,
+    "web_bytes": 1516159,
+    "source_video": {
+      "width": 2560,
+      "height": 640,
+      "avg_frame_rate": "50/1",
+      "duration": "4.000000",
+      "nb_frames": "200"
+    },
+    "web_video": {
+      "width": 1920,
+      "height": 480,
+      "avg_frame_rate": "50/1",
+      "duration": "4.000000",
+      "nb_frames": "200"
+    }
+  },
+  {
+    "file": "floor-sit.mp4",
+    "source": "comparisons/floor-sit.mp4",
+    "sha256": "4ad9908c27e70e150de910a2abe1e49ce48a9ad55e7e18430f710822baaa6639",
+    "source_bytes": 4284914,
+    "web_bytes": 1658868,
+    "source_video": {
+      "width": 2560,
+      "height": 640,
+      "avg_frame_rate": "50/1",
+      "duration": "4.320000",
+      "nb_frames": "216"
+    },
+    "web_video": {
+      "width": 1920,
+      "height": 480,
+      "avg_frame_rate": "50/1",
+      "duration": "4.320000",
+      "nb_frames": "216"
     }
   }
 ]

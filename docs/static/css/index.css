@@ -904,7 +904,17 @@ code {
   font-size: clamp(1.4rem, 2.7vw, 1.9rem);
 }
 #simulation .demo-card video { aspect-ratio: 5 / 3; background: white; }
-#simulation .panels video { aspect-ratio: 9 / 2; }
+#simulation .panels video { aspect-ratio: 4 / 1; }
+.panels figcaption {
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+}
+.panels figcaption span {
+  font-weight: 400;
+  color: var(--muted);
+  line-height: 1.5;
+}
 .panels {
   max-width: 940px;
   margin: auto;

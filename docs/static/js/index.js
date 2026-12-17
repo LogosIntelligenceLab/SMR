@@ -84,7 +84,32 @@ document.addEventListener("DOMContentLoaded", () => {
   updateScroll();
 });
 
-// Only the featured video plays automatically; galleries load on user playback.
+// Enable autoplay only in view so the gallery does not fetch every MP4 at startup.
+document.addEventListener("DOMContentLoaded", () => {
+  const visible = new Set();
+  function updateClip(clip) {
+    clip.autoplay = visible.has(clip) && !document.hidden;
+    if (clip.autoplay) {
+      clip.muted = true;
+      // Native controls remain available when browser settings block autoplay.
+      clip.play().catch(() => {});
+    } else {
+      clip.pause();
+    }
+  }
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      const clip = entry.target;
+      if (entry.isIntersecting) visible.add(clip);
+      else visible.delete(clip);
+      updateClip(clip);
+    }
+  });
+  document.querySelectorAll(".demo-card video").forEach(clip => observer.observe(clip));
+  document.addEventListener("visibilitychange", () => visible.forEach(updateClip));
+});
+
+// Featured video and teleoperation selector.
 document.addEventListener("DOMContentLoaded", () => {
   const video = document.getElementById("hero-video");
   const playback = document.getElementById("hero-playback");

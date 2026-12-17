@@ -19,7 +19,7 @@
     <link rel="canonical" href="https://logosintelligencelab.github.io/SMR/" />
     <title>SMR: Learning Streaming Motion Retargeting from Human Motion Semantics</title>
     <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg?v=2" />
-    <link rel="stylesheet" href="static/css/index.css?v=5" />
+    <link rel="stylesheet" href="static/css/index.css?v=7" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -28,7 +28,7 @@
       media="print"
       onload="this.onload=null;this.media='all'"
     />
-    <script defer src="static/js/index.js?v=4"></script>
+    <script defer src="static/js/index.js?v=6"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -505,22 +505,22 @@
           </p>
           <div class="demo-grid">
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
                 aria-label="Webster flip" poster="static/videos/webster-flip.jpg" src="static/videos/webster-flip.mp4"></video>
               <figcaption>Webster flip</figcaption>
             </figure>
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
                 aria-label="Jump into a shoulder roll" poster="static/videos/tiger-roll.jpg" src="static/videos/tiger-roll.mp4"></video>
               <figcaption>Jump into a shoulder roll</figcaption>
             </figure>
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
                 aria-label="Spinning kick" poster="static/videos/spin-kick.jpg" src="static/videos/spin-kick.mp4"></video>
               <figcaption>Spinning kick</figcaption>
             </figure>
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
                 aria-label="Fall and get up" poster="static/videos/lafan-getup.jpg" src="static/videos/lafan-getup.mp4"></video>
               <figcaption>Fall and get up</figcaption>
             </figure>
@@ -530,36 +530,36 @@
             The fall and recovery come from LaFAN1. The paper’s qualitative examples use the
             50,000-step SMR checkpoint.
           </p>
-          <h3 class="result-heading">Comparing motion references</h3>
+          <h3 class="result-heading" id="comparisons">Comparing motion references</h3>
           <p class="benchmark-copy">
-            Each clip pairs the human motion with GMR, NMR and SMR at matching timestamps.
-            Compare arm alignment during the overhead reach and watch how the knees bend
-            and the torso tilts during the half squat.
+            Each selected clip pairs one human motion with three synchronized G1 references.
+            SMR uses the 50,000-step checkpoint. The grid marks ground height.
+            The rendered models can cross it because these clips show references before physical execution.
           </p>
           <div class="demo-grid panels">
             <figure class="demo-card">
               <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
-              <video controls muted playsinline preload="none" controlslist="nodownload"
-                aria-label="Overhead reach" poster="static/videos/overhead-reach.jpg" src="static/videos/overhead-reach.mp4"></video>
-              <figcaption>Overhead reach</figcaption>
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
+                aria-label="Hands-and-knees crawl — SMPL-H, GMR, NMR and SMR" poster="static/videos/crawl.jpg" src="static/videos/crawl.mp4"></video>
+              <figcaption><strong>Hands-and-knees crawl</strong><span>Watch how high the knees sit above the grid as each hand moves forward.</span></figcaption>
             </figure>
             <figure class="demo-card">
               <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
-              <video controls muted playsinline preload="none" controlslist="nodownload"
-                aria-label="Floor support" poster="static/videos/floor-support.jpg" src="static/videos/floor-support.mp4"></video>
-              <figcaption>Floor support</figcaption>
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
+                aria-label="Single-arm reach — SMPL-H, GMR, NMR and SMR" poster="static/videos/high-reach.jpg" src="static/videos/high-reach.mp4"></video>
+              <figcaption><strong>Single-arm reach</strong><span>Compare the sideways lean of the torso as the right hand passes overhead.</span></figcaption>
             </figure>
             <figure class="demo-card">
               <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
-              <video controls muted playsinline preload="none" controlslist="nodownload"
-                aria-label="Dance step" poster="static/videos/dance-step.jpg" src="static/videos/dance-step.mp4"></video>
-              <figcaption>Dance step</figcaption>
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
+                aria-label="Squat and turn — SMPL-H, GMR, NMR and SMR" poster="static/videos/squat-turn.jpg" src="static/videos/squat-turn.mp4"></video>
+              <figcaption><strong>Squat and turn</strong><span>Follow both wrists as the arms sweep out and the body rises from the squat.</span></figcaption>
             </figure>
-            <figure class="demo-card">
+            <figure class="demo-card" id="floor-sit">
               <div class="panel-labels"><span>SMPL-H</span><span>GMR</span><span>NMR</span><strong>SMR</strong></div>
-              <video controls muted playsinline preload="none" controlslist="nodownload"
-                aria-label="Half squat" poster="static/videos/half-squat.jpg" src="static/videos/half-squat.mp4"></video>
-              <figcaption>Half squat</figcaption>
+              <video controls muted loop playsinline preload="none" controlslist="nodownload"
+                aria-label="Sitting down — SMPL-H, GMR, NMR and SMR" poster="static/videos/floor-sit.jpg" src="static/videos/floor-sit.mp4"></video>
+              <figcaption><strong>Sitting down</strong><span>Watch the torso lean forward toward the knees as the person settles into a seated pose.</span></figcaption>
             </figure>
           </div>
         </div>
@@ -572,27 +572,27 @@
           <p class="section-intro">SMR translates the operator’s movements into references for the G1. The five clips show the robot moving a pillow on a bed, walking with a bag, handling a cloth at a washing machine, moving its arms and kneeling.</p>
           <div class="demo-grid teleoperation">
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Pillow"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload" data-label="Pillow"
                 aria-label="Moving a pillow" poster="static/videos/pillow.jpg" src="static/videos/pillow.mp4"></video>
               <figcaption>Moving a pillow</figcaption>
             </figure>
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Bag"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload" data-label="Bag"
                 aria-label="Carrying a bag" poster="static/videos/bag.jpg" src="static/videos/bag.mp4"></video>
               <figcaption>Carrying a bag</figcaption>
             </figure>
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Washer"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload" data-label="Washer"
                 aria-label="Handling a cloth at the washer" poster="static/videos/washer.jpg" src="static/videos/washer.mp4"></video>
               <figcaption>Handling a cloth at the washer</figcaption>
             </figure>
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Arms"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload" data-label="Arms"
                 aria-label="Arm motion" poster="static/videos/arms-smr.jpg?v=3" src="static/videos/arms-smr.mp4?v=3"></video>
               <figcaption>Arm motion</figcaption>
             </figure>
             <figure class="demo-card">
-              <video controls muted playsinline preload="none" controlslist="nodownload" data-label="Kneeling"
+              <video controls muted loop playsinline preload="none" controlslist="nodownload" data-label="Kneeling"
                 aria-label="Kneeling" poster="static/videos/kneeling-smr.jpg?v=3" src="static/videos/kneeling-smr.mp4?v=3"></video>
               <figcaption>Kneeling</figcaption>
             </figure>
