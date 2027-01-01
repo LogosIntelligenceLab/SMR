@@ -587,6 +587,16 @@ code {
   .project-info {
     padding: 55px 0 35px;
   }
+  .publication-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 540px;
+    margin-inline: auto;
+  }
+  .publication-links .button {
+    min-height: 44px;
+    padding-inline: 8px;
+  }
 }
 @media (max-width: 540px) {
   .container {
@@ -629,8 +639,10 @@ code {
   }
   .publication-authors {
     font-size: 0.9rem;
+    text-wrap: balance;
   }
   .publication-links {
+    grid-template-columns: repeat(2, 1fr);
     gap: 8px;
   }
   .button {
